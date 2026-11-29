@@ -1,35 +1,35 @@
 {
   "version": "1.2.0",
   "tag": "v1.2.0",
-  "pub_date": "2026-11-29T21:30:13Z",
+  "pub_date": "2026-11-29T23:47:48Z",
   "notes": "Aggiornamenti automatici di sicurezza, interfaccia e stabilità.",
   "url": "https://github.com/Francesyk/Vylo-Password-Document-Manager/releases/download/v1.2.0/Vylo-Setup-x64.exe",
-  "sha256": "6a3fafb1bcf04ac49158274c9e743b3bbde0bb7677a08a7b6bed229a34973f72",
+  "sha256": "57e5ed99048cff6c46aca9d1d13c79cf463ad660a04d468f28106d69fa9b676e",
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/Francesyk/Vylo-Password-Document-Manager/releases/download/v1.2.0/Vylo-Setup-x64.exe",
-      "sha256": "6a3fafb1bcf04ac49158274c9e743b3bbde0bb7677a08a7b6bed229a34973f72",
+      "sha256": "57e5ed99048cff6c46aca9d1d13c79cf463ad660a04d468f28106d69fa9b676e",
       "size": 34509312
     },
     "windows-x86": {
       "url": "https://github.com/Francesyk/Vylo-Password-Document-Manager/releases/download/v1.2.0/Vylo-Setup-x86.exe",
-      "sha256": "cc1db03fba461750520a73e16ea48b45f9e9a7cdb2940df8bb8eb7e5a2ba0ca4",
+      "sha256": "6b56b205e8ad62828571392a56e33b848e33927b50052ef99d9cc51eee9b3937",
       "size": 28765184
     },
     "windows-aarch64": {
       "url": "https://github.com/Francesyk/Vylo-Password-Document-Manager/releases/download/v1.2.0/Vylo-Setup-arm64.exe",
-      "sha256": "ea6de70542b16e1d92af5c7912234b710c3a9c0872a509cc47b0054be8f57b7a",
+      "sha256": "94bfb33936e8e4dce2203868b4971cb9696da9e9c8fc818292bbfef56089a070",
       "size": 30096896
     },
     "darwin-aarch64": {
       "url": "https://github.com/Francesyk/Vylo-Password-Document-Manager/releases/download/v1.2.0/Vylo-macOS-AppleSilicon.dmg",
-      "sha256": "9329ba948387b5c131adf40639944d9f486ccae17b0374b8be262b9177ffe15f",
-      "size": 21466196
+      "sha256": "4de3c5b83b5887040d66d83892dbbe43cf40384830b5e3ae5667d6d6f41bd801",
+      "size": 21466174
     },
     "darwin-x86_64": {
       "url": "https://github.com/Francesyk/Vylo-Password-Document-Manager/releases/download/v1.2.0/Vylo-macOS-Intel.dmg",
-      "sha256": "f225df4aeb1747fdaa02628a18c9211206513047f0617a16b4506e76e30676f4",
-      "size": 21979216
+      "sha256": "f17e5717589bd9566232311fbb4ec6faebe916de1284ef822ccadca718c8f5bd",
+      "size": 21979225
     }
   }
 }
